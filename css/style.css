@@ -1,0 +1,63 @@
+:root {
+  --primary-color-100: #243fdb;
+  --primary-color-200: #192DB7;
+  --primary-color-300: #0F1E93;
+  --primary-color-400: #09147A;
+  --text-dark-primary: #3A3541DE;
+  --text-dark-secondary: #3A3541AE;
+  --text-dark-disabled: #3A354161;
+  --text-light-primary: #FFFFFF;
+  --text-light-secondary: #E7E3FCAE;
+  --text-light-disabled: #E7E3FC61;
+  --paper-background: #22282A ;
+  --body-background: #2f3334 ;
+  --header-background: #181a1c8a ;
+  --extra-background: #3D4142 ;
+  --outline-border: #E7E3FC3B ;
+  --input-border: #E7E3FC38 ;
+  --input-field-bg: #E7E3FC0A ;
+  --chip-bg: #E7E3FC14 ;
+  --info-pressed: #024DB7 ;
+  --info-hover: #0367DB ;
+  --info-default: #0586FF ;
+  --info-bg: #CDF1FF4D ;
+  --success-pressed: #60A125 ;
+  --success-hover: #7EC036 ;
+  --success-default: #9FE04A ;
+  --success-bg: #F4FDDBCC ;
+  --warning-pressed: #B7A207 ;
+  --warning-hover: #DBC40A ;
+  --warning-default: #FFE70F ;
+  --warning-bg: #FFFCCFCC ;
+  --error-pressed: #B71F1D;
+  --error-hover: #DB3A2A ;
+  --error-default: #FF5B3A ;
+  --error-bg: #FFEAD780 ;
+
+  --font-family: 'Lato', sans-serif;
+
+  --fw-bold: 700;
+  --fw-semibold: 600;
+  --fw-medium: 500;
+  --fw-regular: 400;
+
+  --fs-h1: 48px;
+  --fs-h2: 40px;
+  --fs-h3: 32px;
+  --fs-h4: 24px;
+  --fs-h5: 20px;
+  --fs-h6: 18px;
+
+  --fs-body-lg: 18px;
+  --fs-body-md: 16px;
+  --fs-body-sm: 14px;
+  --fs-caption-1: 12px;
+  --fs-caption-2: 10px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-family)
+}

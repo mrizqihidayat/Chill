@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/homepage.css">
+
+  <title>Beranda</title>
+</head>
+<body>
+  <header class="header">
+    <div class="navbar">
+      <img class="logo" src="assets/logo.png" alt="logo chill">
+      <ul class="navbar-menu">
+        <li><a href="#">Series</a></li>
+        <li><a href="#">Film</a></li>
+        <li><a href="#">Daftar Saya</a></li>
+      </ul>
+    </div>
+
+    <div class="profile" id="profileToggle">
+      <img class="user" src="assets/profile.png" alt="profile">
+      <img class="arrow" src="assets/arrow.png" id="arrowIcon">
+
+      <div class="dropdown-menu" id="dropdownMenu">
+        <a href="#"><img src="assets/account.png">Profile</a>
+        <a href="#"><img src="assets/star.png">Ubah Premium</a>
+        <a href="login.html"><img src="assets/logout.png">Keluar</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-section">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <h1>Duty After School</h1>
+        <p>
+          Sebuah benda tak dikenal mengambil alih dunia. Dalam keputusasaan, Departemen Pertahanan mulai merekrut lebih banyak tentara, termasuk siswa sekolah menengah. Mereka pun segera menjadi pejuang garis depan dalam perang.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn-play">Mulai</button>
+          <button class="btn-more"><img src="assets/info.png">Selengkapnya</button>
+          <span class="age">18+</span>
+        </div>
+      </div>
+
+      <button class="btn-sound"><img  src="assets/soundOff.png"></button>
+
+    </div>
+  </section>
+
+  <section class="movie-section">
+    <h3 class="movie-section-title">Melanjutkan Tonton Film</h3>
+    
+    <div class="movie-wrapper" >
+      <button class="arrow-left" onclick="scrollSlider('left')">
+        <img src="assets/arrow-left.png">
+      </button>
+
+      <div class="movie-list" id="movieSlider">
+        <div class="movie-card">
+          <img src="../assets/movies/Type=1.png"> 
+          <div class="card-content">
+            <h6 class="movie-title">My Perfect Stranger</h6>
+            <div class="movie-info">
+              <img src="assets/star.png">
+              <span class="rating"> 4.5/5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="../assets/movies/Type=2.png"> 
+          <div class="card-content">
+            <h6 class="movie-title">Shazam</h6>
+            <div class="movie-info">
+              <img src="assets/star.png">
+              <span class="rating"> 4.0/5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="../assets/movies/Type=5.png"> 
+          <div class="card-content">
+            <h6 class="movie-title">Blue Lock</h6>
+            <div class="movie-info">
+              <img src="assets/star.png">
+              <span class="rating"> 4.6/5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="../assets/movies/Type=8.png"> 
+          <div class="card-content">
+            <h6 class="movie-title">Rio</h6>
+            <div class="movie-info">
+              <img src="assets/star.png">
+              <span class="rating"> 4.2/5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="../assets/movies/Type=10.png"> 
+          <div class="card-content">
+            <h6 class="movie-title">Big Hero 6</h6>
+            <div class="movie-info">
+              <img src="assets/star.png">
+              <span class="rating"> 4.2/5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="../assets/movies/Type=11.png"> 
+          <div class="card-content">
+            <h6 class="movie-title">Suzume</h6>
+            <div class="movie-info">
+              <img src="assets/star.png">
+              <span class="rating"> 4.3/5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="../assets/movies/Type=12.png"> 
+          <div class="card-content">
+            <h6 class="movie-title">The Batman</h6>
+            <div class="movie-info">
+              <img src="assets/star.png">
+              <span class="rating"> 4.7/5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="../assets/movies/Type=9.png"> 
+          <div class="card-content">
+            <h6 class="movie-title">Missing</h6>
+            <div class="movie-info">
+              <img src="assets/star.png">
+              <span class="rating"> 4.0/5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="../assets/movies/Type=20.png"> 
+          <div class="card-content">
+            <h6 class="movie-title">Megan</h6>
+            <div class="movie-info">
+              <img src="assets/star.png">
+              <span class="rating"> 4.1/5</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="../assets/movies/Type=7.png"> 
+          <div class="card-content">
+            <h6 class="movie-title">The Tomorrow War</h6>
+            <div class="movie-info">
+              <img src="assets/star.png">
+              <span class="rating"> 4.0/5</span>
+            </div>
+          </div>
+        </div>
+
+      <button class="arrow-right" onclick="scrollSlider('right')">
+        <img src="assets/arrow-right.png">
+      </button>
+    </div>
+  </section>
+
+  <section class="top-section">
+    <h3 class="top-section-title">Top Rating Film dan Series Hari ini</h3>
+    
+    <div class="top-wrapper" >
+      <button class="arrow-left" onclick="scrollSlider2('left')">
+        <img src="assets/arrow-left.png">
+      </button>
+
+      <div class="top-list" id="topSlider">        
+        
+        <div class="top-card">
+          <img src="../assets/movies/Number=18.png"> 
+          <div class="series-info">
+            <span class="episode">Episode Baru</span>
+          </div>
+        </div>
+
+        <div class="top-card">
+          <img src="../assets/movies/Number=9.png"> 
+        </div>
+
+        <div class="top-card">
+          <img src="../assets/movies/Number=26.png"> 
+        </div>
+
+        <div class="top-card">
+          <img src="../assets/movies/Number=5.png"> 
+          <div class="series-info">
+            <span class="episode">Episode Baru</span>
+          </div>
+        </div>
+
+        <div class="top-card">
+          <img src="../assets/movies/Number=10.png"> 
+        </div>
+
+        <div class="top-card">
+          <img src="../assets/movies/Number=17.png"> 
+          <div class="series-info">
+            <span class="episode">Episode Baru</span>
+          </div>
+        </div>
+
+        <div class="top-card">
+          <img src="../assets/movies/Number=23.png"> 
+        </div>
+
+        <div class="top-card">
+          <img src="../assets/movies/Number=22.png"> 
+        </div>
+
+      <button class="arrow-right" onclick="scrollSlider2('right')">
+        <img src="assets/arrow-right.png">
+      </button>
+    </div>
+  </section>
+
+  <section class="trending-section">
+    <h3 class="trending-section-title">Film Trending</h3>
+    
+    <div class="trending-wrapper" >
+      <button class="arrow-left" onclick="scrollSlider3('left')">
+        <img src="assets/arrow-left.png">
+      </button>
+
+      <div class="trending-list" id="trendingSlider">        
+        <div class="trending-card">
+          <img src="../assets/movies/Number=3.png"> 
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div>
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=7.png">
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div> 
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=9.png"> 
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div>
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=8.png"> 
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div>
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=14.png"> 
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div>
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=16.png"> 
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div>
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=19.png"> 
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div>
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=21.png"> 
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div>
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=25.png"> 
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div>
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=27.png"> 
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div>
+        </div>
+
+        <button class="arrow-right" onclick="scrollSlider3('right')">
+          <img src="assets/arrow-right.png">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="new-section">
+    <h3 class="new-section-title">Rilis Baru</h3>
+    
+    <div class="new-wrapper" >
+      <button class="arrow-left" onclick="scrollSlider4('left')">
+        <img src="assets/arrow-left.png">
+      </button>
+
+      <div class="new-list" id="newSlider">  
+        
+        <div class="trending-card">
+          <img src="../assets/movies/Number=16.png"> 
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div>
+        </div>
+
+        <div class="top-card">
+          <img src="../assets/movies/Number=17.png"> 
+          <div class="series-info">
+            <span class="episode">Episode Baru</span>
+          </div>
+        </div>
+
+        <div class="top-card">
+          <img src="../assets/movies/Number=11.png"> 
+          <div class="series-info">
+            <span class="episode">Episode Baru</span>
+          </div>
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=26.png"> 
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=8.png">
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div> 
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=29.png"> 
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=1.png"> 
+          <div class="trending-info">
+            <span>Top</span>
+            <span>10</span>
+          </div>
+        </div>
+
+        <div class="trending-card">
+          <img src="../assets/movies/Number=24.png"> 
+        </div>
+
+        <button class="arrow-right" onclick="scrollSlider4('right')">
+          <img src="assets/arrow-right.png">
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-left">
+        <img src="assets/logo.png" alt="Chill Logo" class="footer-logo">
+        <p class="copyright">
+          ©2023 Chill All Rights Reserved
+        </p>
+      </div>
+
+      <div class="footer-section">
+        <button class="footer-toggle">
+          <span>Genre</span>
+          <span class="arrow-footer">›</span>
+        </button>
+
+        <div class="footer-content">
+          <div class="genre-grid">
+            <div class="genre-col">
+              <a href="#">Aksi</a>
+              <a href="#">Anak-anak</a>
+              <a href="#">Anime</a>
+              <a href="#">Britania</a>
+            </div>
+
+            <div class="genre-col">
+              <a href="#">Drama</a>
+              <a href="#">Fantasi Ilmiah & Fantasi</a>
+              <a href="#">Kejahatan</a>
+              <a href="#">KDrama</a>
+            </div>
+
+            <div class="genre-col">
+              <a href="#">Komedi</a>
+              <a href="#">Petualangan</a>
+              <a href="#">Perang</a>
+              <a href="#">Romantis</a>
+            </div>
+
+            <div class="genre-col">
+              <a href="#">Sains & Alam</a>
+              <a href="#">Thriller</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-section footer-accordion">
+        <button class="footer-toggle">
+          <span>Bantuan</span>
+          <span class="arrow-footer">›</span>
+        </button>
+
+        <div class="footer-content">
+          <div class="help-col">
+            <a href="#">FAQ</a>
+            <a href="#">Kontak Kami</a>
+            <a href="#">Privasi</a>
+            <a href="#">Syarat & Ketentuan</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="/js/homepage.js"></script>
+</body>
+</html>

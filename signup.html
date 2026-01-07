@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/signup.css">
+
+  <title>Daftar</title>
+</head>
+<body>
+  <section class="section-signup">
+    <form class="form-signup">
+
+      <div class="form-logo">
+        <img src="assets/logo.png" alt="Chill logo">
+      </div>
+
+      <div class="form-tittle">
+        <h3>Daftar</h3>
+        <p>Selamat datang!</p>
+      </div>
+
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Masukkan username"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="password">Kata sandi</label>
+        <div class="input-container">
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Masukkan kata sandi"
+            required
+          >
+          <img src="assets/eyeOff.png" class="toggle-password" id="togglePassword" alt="Toggle Password">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="password_confirm">Konfirmasi kata sandi</label>
+        <div class="input-container">
+          <input
+            type="password"
+            id="password_confirm"
+            name="password_confirm"
+            placeholder="Masukkan kata sandi"
+            required
+          >
+          <img src="assets/eyeOff.png" class="toggle-password" id="toggleConfirmPassword" alt="Toggle Password">
+        </div>
+        <div class="toLogin">
+          <span>Sudah punya akun?</span>
+          <a href="login.html">Masuk</a>
+        </div>
+      </div>
+
+      <div class="button-signup">
+        <button type="submit" class="bt-signup">Daftar</button>
+        <div class="divider">Atau</div>
+        <button type="button"  class="bt-signup-google"> <img src="assets/google.png" alt="Google icon"> Daftar dengan google</button>
+      </div>
+
+    </form>
+  </section>
+
+  <script src="/js/signup.js"></script>
+</body>
+</html>
